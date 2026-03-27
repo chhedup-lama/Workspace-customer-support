@@ -2,66 +2,64 @@ import { StateBadge, SlaBadge } from '../shared/Badge';
 import Avatar from '../shared/Avatar';
 
 const USERS = {
-  'AGT-014': { name: 'James Okafor', avatar: 'JO' },
-  'AGT-009': { name: 'Priya Sharma', avatar: 'PS' },
-  'AGT-022': { name: 'Tom Walsh', avatar: 'TW' },
-  'AGT-011': { name: 'Lisa Park', avatar: 'LP' },
-  'SUP-003': { name: 'Sandra Williams', avatar: 'SW' },
-  'SPE-007': { name: 'David Ng', avatar: 'DN' },
-  'SPE-002': { name: 'Karen Fox', avatar: 'KF' },
+  'AGT-014': { name: 'James Okafor',    avatar: 'JO', role: 'Owner' },
+  'AGT-009': { name: 'Priya Sharma',    avatar: 'PS', role: 'Owner' },
+  'AGT-022': { name: 'Tom Walsh',       avatar: 'TW', role: 'Owner' },
+  'AGT-011': { name: 'Lisa Park',       avatar: 'LP', role: 'Owner' },
+  'SUP-003': { name: 'Sandra Williams', avatar: 'SW', role: 'Supervisor' },
+  'SPE-007': { name: 'David Ng',        avatar: 'DN', role: 'Billing Specialist' },
+  'SPE-002': { name: 'Karen Fox',       avatar: 'KF', role: 'Fraud Specialist' },
 };
 
-export default function OwnershipBar({ conversation }) {
-  const agent = USERS[conversation.agentId];
-  const specialist = conversation.specialistId ? USERS[conversation.specialistId] : null;
-  const supervisor = conversation.supervisorId ? USERS[conversation.supervisorId] : null;
-
+function Participant({ userId, label }) {
+  const u = USERS[userId];
+  if (!u) return null;
   return (
-    <div className="bg-white border-b border-border px-5 py-2.5 flex items-center gap-4 flex-wrap">
-      {/* State */}
-      <StateBadge state={conversation.state} />
+    <div className="flex items-center gap-1.5">
+      <Avatar initials={u.avatar} size="sm" />
+      <div>
+        <span className="text-xs font-semibold text-ink">{u.name}</span>
+        <span className="text-2xs text-muted ml-1">({label || u.role})</span>
+      </div>
+    </div>
+  );
+}
 
-      {/* SLA */}
+export default function OwnershipBar({ conversation }) {
+  return (
+    <div className="bg-raised border-b border-border px-4 py-2 flex items-center gap-4 flex-wrap">
+      {/* State + SLA */}
+      <StateBadge state={conversation.state} />
+      <span className="text-divider">|</span>
       <SlaBadge status={conversation.slaStatus} elapsed={conversation.slaElapsed} />
 
       <div className="flex-1" />
 
       {/* Participants */}
-      <div className="flex items-center gap-3 text-xs text-muted">
-        {agent && (
-          <div className="flex items-center gap-1.5">
-            <Avatar initials={agent.avatar} size="sm" />
-            <span className="font-semibold text-navy">{agent.name}</span>
-            <span className="text-muted">(Owner)</span>
-          </div>
-        )}
-        {specialist && (
+      <div className="flex items-center gap-4">
+        <Participant userId={conversation.agentId} label="Owner" />
+        {conversation.specialistId && (
           <>
-            <span className="text-border">·</span>
-            <div className="flex items-center gap-1.5">
-              <Avatar initials={specialist.avatar} size="sm" />
-              <span className="font-semibold text-navy">{specialist.name}</span>
-              <span className="text-muted">(Specialist)</span>
-            </div>
+            <span className="text-border text-xs">·</span>
+            <Participant userId={conversation.specialistId} />
           </>
         )}
-        {supervisor && (
+        {conversation.supervisorId && (
           <>
-            <span className="text-border">·</span>
-            <div className="flex items-center gap-1.5">
-              <Avatar initials={supervisor.avatar} size="sm" />
-              <span className="font-semibold text-navy">{supervisor.name}</span>
-              <span className="text-muted">(Supervisor)</span>
-            </div>
+            <span className="text-border text-xs">·</span>
+            <Participant userId={conversation.supervisorId} />
           </>
         )}
       </div>
 
+      <span className="text-divider">|</span>
+
       {/* Actions */}
-      <div className="flex items-center gap-2">
-        <button className="btn-secondary text-xs px-3 py-1.5">Request Help</button>
-        <button className="btn-secondary text-xs px-3 py-1.5">Escalate</button>
-        <button className="btn-secondary text-xs px-3 py-1.5">Reassign</button>
+      <div className="flex items-center gap-1.5">
+        <button className="btn-secondary">Request Help</button>
+        <button className="btn-secondary">Escalate</button>
+        <button className="btn-secondary">Reassign</button>
+        <button className="btn-primary">Close Case</button>
       </div>
     </div>
   );

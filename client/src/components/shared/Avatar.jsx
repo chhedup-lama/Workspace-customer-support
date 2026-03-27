@@ -1,10 +1,11 @@
+// Muted, professional avatar colours — no bright hues
 const COLORS = [
-  'bg-navy text-white',
-  'bg-accent text-white',
-  'bg-purple-600 text-white',
-  'bg-teal-600 text-white',
-  'bg-emerald-600 text-white',
-  'bg-rose-600 text-white',
+  'bg-topbar text-white',
+  'bg-primary-dark text-white',
+  'bg-status-purple text-white',
+  'bg-status-teal text-white',
+  'bg-status-info text-white',
+  'bg-subtle text-white',
 ];
 
 function colorFor(initials) {
@@ -13,7 +14,10 @@ function colorFor(initials) {
 }
 
 export default function Avatar({ initials, size = 'md', className = '' }) {
-  const sizeClass = size === 'sm' ? 'w-7 h-7 text-xs' : size === 'lg' ? 'w-10 h-10 text-base' : 'w-8 h-8 text-sm';
+  const sizeClass =
+    size === 'sm' ? 'w-6 h-6 text-2xs' :
+    size === 'lg' ? 'w-9 h-9 text-sm' :
+                   'w-7 h-7 text-xs';
   const color = colorFor(initials || 'XX');
   return (
     <div className={`${sizeClass} ${color} rounded-full flex items-center justify-center font-semibold shrink-0 ${className}`}>

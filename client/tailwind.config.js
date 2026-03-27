@@ -4,27 +4,38 @@ export default {
   theme: {
     extend: {
       colors: {
-        navy: {
-          DEFAULT: '#18233F',
-          600: '#1e2d52',
-          700: '#131b30',
-          800: '#0e1424',
+        canvas:  '#f0f2f4',
+        surface: '#ffffff',
+        raised:  '#f8f9fa',
+        topbar:  '#1b3a5c',
+        ink:     '#1d2533',
+        subtle:  '#3d4a5c',
+        muted:   '#6b7a8d',
+        border:  '#dde1e7',
+        divider: '#eaecef',
+        primary: {
+          DEFAULT: '#0070d2',
+          hover:   '#005fb2',
+          light:   '#e8f4fd',
+          dark:    '#004c8c',
         },
-        accent: {
-          DEFAULT: '#FF5A1F',
-          hover: '#e64d18',
-          light: '#fff0eb',
+        status: {
+          critical: '#b91c1c',
+          high:     '#c2410c',
+          medium:   '#b45309',
+          low:      '#15803d',
+          info:     '#0369a1',
+          purple:   '#7e22ce',
+          teal:     '#0f766e',
         },
-        panel: '#F7EFED',
-        page: '#F3F3F4',
-        border: '#D8D3D1',
-        muted: '#4F5565',
+      },
+      fontSize: {
+        '2xs': ['0.65rem', { lineHeight: '1rem' }],
       },
       fontFamily: {
-        sans: ['Open Sans', 'system-ui', 'sans-serif'],
+        sans: ['"Segoe UI"', 'system-ui', 'sans-serif'],
       },
     },
   },
   plugins: [],
 }
-

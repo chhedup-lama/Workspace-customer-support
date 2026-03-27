@@ -1,0 +1,71 @@
+{
+  "id": "CASE-4802",
+  "channel": "Email",
+  "queue": "Billing Support",
+  "slaTarget": "8 hours",
+  "slaStatus": "ON TRACK",
+  "slaElapsed": "2h 15m",
+  "priority": "Medium",
+  "sentiment": "Negative",
+  "sentimentHistory": ["Neutral", "Negative"],
+  "state": "Pending Specialist",
+  "created": "2026-03-27T10:31:00Z",
+  "lastActivity": "2026-03-27T12:46:00Z",
+  "customerId": "CUST-00184",
+  "agentId": "AGT-009",
+  "specialistId": "SPE-007",
+  "issueType": "billing-dispute",
+  "subject": "Re: Duplicate charge on my account — March invoice",
+  "participants": [
+    { "id": "CUST-00184", "name": "David Chen", "role": "Customer" },
+    { "id": "AGT-009", "name": "Priya Sharma", "role": "Agent" },
+    { "id": "SPE-007", "name": "David Ng", "role": "Billing Specialist" }
+  ],
+  "transcript": [
+    {
+      "timestamp": "2026-03-27T10:31:00Z",
+      "senderId": "CUST-00184",
+      "senderName": "David Chen",
+      "senderType": "customer",
+      "message": "Dear Lumora Support,\n\nI'm writing to flag an urgent issue with my latest bill. Looking at my March invoice (Invoice #INV-20260327-00184), I've been charged £89.99 twice on the same date — 24th March. My direct debit has already processed both charges, meaning £89.99 has been taken incorrectly from my account.\n\nI'd like a full refund of the duplicate charge as soon as possible. I have a screenshot of my bank statement showing both transactions if needed.\n\nRegards,\nDavid Chen\nAccount: #ACC-00184"
+    },
+    {
+      "timestamp": "2026-03-27T11:05:22Z",
+      "senderId": "AGT-009",
+      "senderName": "Priya Sharma",
+      "senderType": "agent",
+      "message": "Dear David,\n\nThank you for contacting us and I'm sorry to hear about this — a duplicate charge is clearly not acceptable and I want to get this resolved for you today.\n\nI've pulled up your account and can see Invoice #INV-20260327-00184. I can confirm there appear to be two payment entries on 24th March, both for £89.99. I'm escalating this immediately to our Billing Specialist team who have the system access to investigate the root cause and process the refund directly.\n\nYou should hear back from us within 2 hours. Your case reference is CASE-4802.\n\nSincerely,\nPriya Sharma\nLumora Customer Support"
+    },
+    {
+      "timestamp": "2026-03-27T11:08:00Z",
+      "senderId": "CUST-00184",
+      "senderName": "David Chen",
+      "senderType": "customer",
+      "message": "Thank you Priya. I appreciate the quick reply. I'm attaching the bank statement screenshot as mentioned. Please let me know what's causing this — I want to make sure it doesn't happen again next month."
+    },
+    {
+      "timestamp": "2026-03-27T12:46:00Z",
+      "senderId": "AGT-009",
+      "senderName": "Priya Sharma",
+      "senderType": "agent",
+      "message": "Dear David,\n\nThank you for sending the statement. Our Billing Specialist David Ng is now reviewing the transaction records and the attachment you've provided. We'll have a full update for you very shortly, no later than 14:00 today.\n\nBest regards,\nPriya Sharma"
+    }
+  ],
+  "internalNotes": [
+    {
+      "timestamp": "2026-03-27T11:06:00Z",
+      "authorId": "AGT-009",
+      "authorName": "Priya Sharma",
+      "note": "Duplicate charge confirmed visually on account — two entries of £89.99 on 24/03. Raised to billing specialist David Ng (SPE-007). Awaiting root cause investigation. Likely a payment gateway retry issue — similar to CASE-4771 last month."
+    },
+    {
+      "timestamp": "2026-03-27T12:44:00Z",
+      "authorId": "SPE-007",
+      "authorName": "David Ng",
+      "note": "Confirmed duplicate — payment gateway timeout caused a retry on 24/03 at 23:47. Both transactions settled. Refund of £89.99 initiated to original payment method. ETA 3-5 business days. Will also apply a £10 goodwill credit to the account. Drafting response to agent now."
+    }
+  ],
+  "currentState": "Pending Specialist",
+  "pendingAction": "Billing Specialist David Ng to confirm refund processing and provide final response for agent to send to customer.",
+  "nextBestAction": "Await specialist confirmation. Once refund is confirmed, send customer a personalised apology with refund timeline and credit note details."
+}

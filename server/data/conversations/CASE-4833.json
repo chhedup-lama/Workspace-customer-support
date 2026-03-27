@@ -1,0 +1,56 @@
+{
+  "id": "CASE-4833",
+  "channel": "Email",
+  "queue": "Tier-1 Digital Support",
+  "slaTarget": "8 hours",
+  "slaStatus": "ON TRACK",
+  "slaElapsed": "1h 05m",
+  "priority": "Low",
+  "sentiment": "Neutral",
+  "sentimentHistory": ["Neutral", "Neutral"],
+  "state": "Pending Customer Response",
+  "created": "2026-03-27T11:55:00Z",
+  "lastActivity": "2026-03-27T13:00:00Z",
+  "customerId": "CUST-00614",
+  "agentId": "AGT-014",
+  "issueType": "equipment-return",
+  "subject": "Re: Wrong router delivered — return and replacement request",
+  "participants": [
+    { "id": "CUST-00614", "name": "Rachel Adams", "role": "Customer" },
+    { "id": "AGT-014", "name": "James Okafor", "role": "Agent" }
+  ],
+  "transcript": [
+    {
+      "timestamp": "2026-03-27T11:55:00Z",
+      "senderId": "CUST-00614",
+      "senderName": "Rachel Adams",
+      "senderType": "customer",
+      "message": "Hello,\n\nI ordered the Lumora Hub Pro router as part of my upgrade (Order #ORD-2026-4491) but received the standard Lumora Hub instead. The box was sealed correctly so I only noticed once I opened it. I'd like to return the wrong item and receive the Hub Pro I ordered. Can you help?\n\nThanks,\nRachel Adams"
+    },
+    {
+      "timestamp": "2026-03-27T12:30:00Z",
+      "senderId": "AGT-014",
+      "senderName": "James Okafor",
+      "senderType": "agent",
+      "message": "Hi Rachel,\n\nThank you for getting in touch, and I'm sorry you received the wrong item — that's clearly our error and I want to sort this out for you quickly.\n\nI've confirmed your order #ORD-2026-4491 and can see the Hub Pro was indeed what you ordered. I've arranged the following:\n\n1. A prepaid returns label has been generated for the incorrect item (Lumora Hub standard). This has been sent to your registered email address (r.adams@webmail.co.uk) and should arrive within the next 10 minutes.\n\n2. Once we receive the return (typically 2-3 working days via our courier), we will dispatch your Lumora Hub Pro on the same day.\n\n3. As an apology for the inconvenience, I've applied a £5 credit to your account.\n\nPlease let me know once you've received the returns label and if there's anything else I can help with.\n\nKind regards,\nJames Okafor\nLumora Customer Support"
+    },
+    {
+      "timestamp": "2026-03-27T13:00:00Z",
+      "senderId": "CUST-00614",
+      "senderName": "Rachel Adams",
+      "senderType": "customer",
+      "message": "Hi James,\n\nThank you, that's very helpful. I haven't received the returns label email yet — could you check it was sent to the right address? I think my email might be r.adams@webmail.co.uk — yes that's correct.\n\nRachel"
+    }
+  ],
+  "internalNotes": [
+    {
+      "timestamp": "2026-03-27T12:28:00Z",
+      "authorId": "AGT-014",
+      "authorName": "James Okafor",
+      "note": "Order confirmed — Hub Pro ordered, Hub Standard dispatched. Warehouse picking error. Returns label generated via courier portal (tracking ref RTN-991204). Label email sent to r.adams@webmail.co.uk. £5 goodwill credit applied. Replacement Hub Pro reserved in warehouse pending return receipt."
+    }
+  ],
+  "currentState": "Pending Customer Response",
+  "pendingAction": "Customer reports not receiving returns label email. Verify email delivery status and resend if needed.",
+  "nextBestAction": "Check courier portal for label delivery status to r.adams@webmail.co.uk. If undelivered, resend label or provide direct download link. Confirm customer has what they need to complete the return."
+}

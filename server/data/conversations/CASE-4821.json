@@ -1,0 +1,125 @@
+{
+  "id": "CASE-4821",
+  "channel": "Web Chat",
+  "queue": "Tier-1 Digital Support",
+  "slaTarget": "4 hours",
+  "slaStatus": "AT RISK",
+  "slaElapsed": "3h 42m",
+  "priority": "High",
+  "sentiment": "Very Negative",
+  "sentimentHistory": ["Neutral", "Negative", "Very Negative"],
+  "state": "Open — Active",
+  "created": "2026-03-27T09:14:00Z",
+  "lastActivity": "2026-03-27T12:56:00Z",
+  "customerId": "CUST-00291",
+  "agentId": "AGT-014",
+  "issueType": "service-outage",
+  "subject": "Broadband completely down — working from home",
+  "participants": [
+    { "id": "CUST-00291", "name": "Sarah Mitchell", "role": "Customer" },
+    { "id": "AGT-014", "name": "James Okafor", "role": "Agent" }
+  ],
+  "transcript": [
+    {
+      "timestamp": "2026-03-27T09:14:22Z",
+      "senderId": "CUST-00291",
+      "senderName": "Sarah Mitchell",
+      "senderType": "customer",
+      "message": "Hi, my broadband has been completely down since around 8am this morning. I work from home full time and I've already lost nearly 3 hours of productivity. This is completely unacceptable. I have back-to-back video calls starting at 1pm."
+    },
+    {
+      "timestamp": "2026-03-27T09:16:05Z",
+      "senderId": "AGT-014",
+      "senderName": "James Okafor",
+      "senderType": "agent",
+      "message": "Hi Sarah, I'm really sorry to hear this — especially on a working day. Let me pull up your account right now and see what's happening. Could you confirm your postcode for me?"
+    },
+    {
+      "timestamp": "2026-03-27T09:16:48Z",
+      "senderId": "CUST-00291",
+      "senderName": "Sarah Mitchell",
+      "senderType": "customer",
+      "message": "SW4 8LR. This is the third time in six months something has gone wrong with my connection. I'm seriously considering switching provider."
+    },
+    {
+      "timestamp": "2026-03-27T09:19:12Z",
+      "senderId": "AGT-014",
+      "senderName": "James Okafor",
+      "senderType": "agent",
+      "message": "Thank you, Sarah. I can see your account. I'm also checking our network status — I can confirm there is a known area outage affecting SW4 and surrounding postcodes since approximately 07:50 this morning. Our engineering team is working on it and the estimated resolution is 13:00 today. I'm really sorry for the disruption."
+    },
+    {
+      "timestamp": "2026-03-27T09:20:01Z",
+      "senderId": "CUST-00291",
+      "senderName": "Sarah Mitchell",
+      "senderType": "customer",
+      "message": "13:00? That's going to cut right into my first call. Is there anything you can actually do to help? A goodwill gesture or something? I'm paying over £80 a month for this."
+    },
+    {
+      "timestamp": "2026-03-27T09:22:30Z",
+      "senderId": "AGT-014",
+      "senderName": "James Okafor",
+      "senderType": "agent",
+      "message": "Absolutely, Sarah — I completely understand. Given the impact this has had on your working day, I'd like to apply a service credit to your account. I'm looking at the options available to me right now. Can I ask — are you currently on our Premium Broadband plan?"
+    },
+    {
+      "timestamp": "2026-03-27T09:23:05Z",
+      "senderId": "CUST-00291",
+      "senderName": "Sarah Mitchell",
+      "senderType": "customer",
+      "message": "Yes, Premium Broadband plus the Home Insurance bundle. Been a customer since 2019."
+    },
+    {
+      "timestamp": "2026-03-27T09:25:18Z",
+      "senderId": "AGT-014",
+      "senderName": "James Okafor",
+      "senderType": "agent",
+      "message": "Thank you — I can see your loyalty here and really appreciate it. I'm going to apply a credit equivalent to 7 days of your broadband service to your next bill. That will appear as approximately £18.60. I'll also flag your account so our team monitors the outage resolution and contacts you if it runs past 13:00. Does that sound fair?"
+    },
+    {
+      "timestamp": "2026-03-27T09:26:02Z",
+      "senderId": "CUST-00291",
+      "senderName": "Sarah Mitchell",
+      "senderType": "customer",
+      "message": "It helps, thank you. But I really need the connection back before 1pm. If it's not fixed by then I'll be calling back and I want this escalated."
+    },
+    {
+      "timestamp": "2026-03-27T09:27:45Z",
+      "senderId": "AGT-014",
+      "senderName": "James Okafor",
+      "senderType": "agent",
+      "message": "Completely understood, Sarah. I've noted that on your case. I'll personally monitor the outage status and if there's any risk it won't be resolved by 12:45, I'll proactively reach out to you so you have time to arrange an alternative. Is this chat the best way to reach you, or would you prefer a callback?"
+    },
+    {
+      "timestamp": "2026-03-27T09:28:30Z",
+      "senderId": "CUST-00291",
+      "senderName": "Sarah Mitchell",
+      "senderType": "customer",
+      "message": "Chat is fine. I'll be at my desk. Thank you."
+    },
+    {
+      "timestamp": "2026-03-27T12:56:00Z",
+      "senderId": "AGT-014",
+      "senderName": "James Okafor",
+      "senderType": "agent",
+      "message": "Hi Sarah — just checking in as promised. Our engineers are still working on the outage. It's now estimated at 13:30. I wanted to give you advance notice so you can prepare for your 1pm call. We sincerely apologise for this. I've updated the credit on your account and escalated the priority of the outage report to our network team."
+    }
+  ],
+  "internalNotes": [
+    {
+      "timestamp": "2026-03-27T09:22:00Z",
+      "authorId": "AGT-014",
+      "authorName": "James Okafor",
+      "note": "Checked network status — confirmed area outage postcode SW4 since 07:50. Est. resolution 13:00. Customer is WFH, high frustration. Applied 7-day service credit (~£18.60). Mentioned switching risk — mark as retention watch."
+    },
+    {
+      "timestamp": "2026-03-27T12:55:00Z",
+      "authorId": "AGT-014",
+      "authorName": "James Okafor",
+      "note": "Outage still ongoing at 12:55. New ETA 13:30. Proactively messaged customer ahead of 1pm calls. Retention flag still active. If not resolved by 14:00 recommend supervisor review for additional compensation."
+    }
+  ],
+  "currentState": "Open — Active",
+  "pendingAction": "Monitor outage resolution. Contact customer if unresolved by 13:30. Consider escalation to supervisor for additional compensation if outage extends beyond 14:00.",
+  "nextBestAction": "Check network status update. If ETA slips past 14:00, escalate to Supervisor Sandra Williams for enhanced compensation approval."
+}

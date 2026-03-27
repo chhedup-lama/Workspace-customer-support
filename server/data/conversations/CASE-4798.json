@@ -1,0 +1,105 @@
+{
+  "id": "CASE-4798",
+  "channel": "Twitter DM",
+  "queue": "Social — Digital Support",
+  "slaTarget": "2 hours",
+  "slaStatus": "BREACHED",
+  "slaElapsed": "5h 10m",
+  "priority": "High",
+  "sentiment": "Very Negative",
+  "sentimentHistory": ["Negative", "Very Negative", "Very Negative"],
+  "state": "Awaiting Supervisor Approval",
+  "created": "2026-03-27T07:50:00Z",
+  "lastActivity": "2026-03-27T13:00:00Z",
+  "customerId": "CUST-00372",
+  "agentId": "AGT-022",
+  "supervisorId": "SUP-003",
+  "issueType": "engineer-no-show",
+  "subject": "Engineer no-show — took day off work for nothing",
+  "participants": [
+    { "id": "CUST-00372", "name": "Emma Rodriguez", "role": "Customer" },
+    { "id": "AGT-022", "name": "Tom Walsh", "role": "Agent" },
+    { "id": "SUP-003", "name": "Sandra Williams", "role": "Supervisor" }
+  ],
+  "transcript": [
+    {
+      "timestamp": "2026-03-27T07:50:00Z",
+      "senderId": "CUST-00372",
+      "senderName": "Emma Rodriguez",
+      "senderType": "customer",
+      "message": "@LumoraSupport I had a scheduled engineer visit today between 8am-12pm. It is now past noon, nobody showed up, nobody called. I took a whole day off work for this. This is absolutely disgraceful. Ref: WO-88421"
+    },
+    {
+      "timestamp": "2026-03-27T08:05:00Z",
+      "senderId": "AGT-022",
+      "senderName": "Tom Walsh",
+      "senderType": "agent",
+      "message": "Hi Emma, I'm really sorry to see this — please DM us your account details and I'll look into work order WO-88421 right away. This should not have happened."
+    },
+    {
+      "timestamp": "2026-03-27T08:09:00Z",
+      "senderId": "CUST-00372",
+      "senderName": "Emma Rodriguez",
+      "senderType": "customer",
+      "message": "DM sent. Account email: e.rodriguez@mailbox.com. I want a proper explanation and I want to know what you're going to do about this. I've lost a full day's pay."
+    },
+    {
+      "timestamp": "2026-03-27T08:22:00Z",
+      "senderId": "AGT-022",
+      "senderName": "Tom Walsh",
+      "senderType": "agent",
+      "message": "Hi Emma, thank you — I've found your account. I can see work order WO-88421 was scheduled for today 08:00-12:00. I'm checking with our field operations team now to find out what happened. I'll come back to you in no more than 30 minutes."
+    },
+    {
+      "timestamp": "2026-03-27T08:55:00Z",
+      "senderId": "AGT-022",
+      "senderName": "Tom Walsh",
+      "senderType": "agent",
+      "message": "Emma, I'm very sorry for the delay in getting back to you. I have now confirmed with field operations that the engineer assigned to your visit (WO-88421) was reallocated to an emergency job overnight. The notification to you failed — this was our error and I'm truly sorry. You were not informed and that is unacceptable. I'm raising a formal complaint on your behalf and escalating this to my supervisor for a compensation review. Can I ask — are you available for a rescheduled visit this week?"
+    },
+    {
+      "timestamp": "2026-03-27T09:10:00Z",
+      "senderId": "CUST-00372",
+      "senderName": "Emma Rodriguez",
+      "senderType": "customer",
+      "message": "I can't believe this. I arranged childcare, I told my employer, I lost a day's wages. A rescheduled visit is fine but I want to know what compensation I'm getting first. I've seen online Lumora is supposed to offer £50 for missed appointments."
+    },
+    {
+      "timestamp": "2026-03-27T09:25:00Z",
+      "senderId": "AGT-022",
+      "senderName": "Tom Walsh",
+      "senderType": "agent",
+      "message": "Emma, you're right to raise that. Our standard missed appointment compensation is £50 credited to your account. Given the circumstances here — no notification, loss of earnings impact, and the inconvenience — I'm requesting supervisor approval for an enhanced compensation package. My supervisor is reviewing this now and we will have a response for you within the hour. I'm sorry this is taking time — I want to make sure we get this right for you."
+    },
+    {
+      "timestamp": "2026-03-27T13:00:00Z",
+      "senderId": "CUST-00372",
+      "senderName": "Emma Rodriguez",
+      "senderType": "customer",
+      "message": "It's now been over an hour and I haven't heard back. Is anyone actually dealing with this?"
+    }
+  ],
+  "internalNotes": [
+    {
+      "timestamp": "2026-03-27T08:50:00Z",
+      "authorId": "AGT-022",
+      "authorName": "Tom Walsh",
+      "note": "Confirmed with field ops: engineer reallocated at 22:30 last night. Automated notification to customer failed (system log error on WO-88421). Formal complaint logged: COMP-2026-0341. Customer claims lost wages — cannot verify but tone and detail suggest genuine impact."
+    },
+    {
+      "timestamp": "2026-03-27T09:20:00Z",
+      "authorId": "AGT-022",
+      "authorName": "Tom Walsh",
+      "note": "Standard no-show compensation is £50 per policy. Given: SLA breach on social channel, notification failure, customer took annual leave, requesting supervisor approval for enhanced offer up to £100 + rebooking priority slot. Escalated to Sandra Williams (SUP-003)."
+    },
+    {
+      "timestamp": "2026-03-27T09:45:00Z",
+      "authorId": "SUP-003",
+      "authorName": "Sandra Williams",
+      "note": "Reviewing. Policy allows up to £100 for no-show with aggravating circumstances. This case qualifies: notification failure, SLA breach, customer took leave. Inclined to approve £100 + priority rebook + formal apology letter. Checking with ops on next available slot before responding."
+    }
+  ],
+  "currentState": "Awaiting Supervisor Approval",
+  "pendingAction": "Supervisor Sandra Williams to confirm enhanced compensation amount and priority rebook slot, then agent Tom Walsh to send final response to customer.",
+  "nextBestAction": "Supervisor to finalise £100 compensation approval and confirm next available engineer slot. Customer message at 13:00 requires urgent response — SLA already breached."
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"d:/workspace/Workspace- customer- support/server/src/routes\")",
+      "Bash(mkdir -p \"d:/workspace/Workspace- customer- support/server/src/services\")",
+      "Bash(mkdir -p \"d:/workspace/Workspace- customer- support/server/data/conversations\")",
+      "Bash(mkdir -p \"d:/workspace/Workspace- customer- support/server/data/customers\")",
+      "Bash(mkdir -p \"d:/workspace/Workspace- customer- support/server/data/knowledge\")"
+    ]
+  }
+}

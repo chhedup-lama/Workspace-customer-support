@@ -1,0 +1,120 @@
+{
+  "id": "CASE-4815",
+  "channel": "WhatsApp",
+  "queue": "Security — Tier 2",
+  "slaTarget": "1 hour",
+  "slaStatus": "AT RISK",
+  "slaElapsed": "0h 48m",
+  "priority": "Critical",
+  "sentiment": "Anxious",
+  "sentimentHistory": ["Neutral", "Anxious", "Anxious"],
+  "state": "Escalated — Specialist Owns",
+  "created": "2026-03-27T12:10:00Z",
+  "lastActivity": "2026-03-27T12:58:00Z",
+  "customerId": "CUST-00509",
+  "agentId": "AGT-011",
+  "specialistId": "SPE-002",
+  "issueType": "account-security",
+  "subject": "Account locked — suspicious login attempts from unknown device",
+  "participants": [
+    { "id": "CUST-00509", "name": "Michael Thompson", "role": "Customer" },
+    { "id": "AGT-011", "name": "Lisa Park", "role": "Agent" },
+    { "id": "SPE-002", "name": "Karen Fox", "role": "Fraud & Security Specialist" }
+  ],
+  "transcript": [
+    {
+      "timestamp": "2026-03-27T12:10:00Z",
+      "senderId": "CUST-00509",
+      "senderName": "Michael Thompson",
+      "senderType": "customer",
+      "message": "Hi, I just got an email saying my Lumora account has been locked due to multiple failed login attempts from an unrecognised device. I definitely didn't try to log in — I'm worried someone is trying to access my account. What do I do?"
+    },
+    {
+      "timestamp": "2026-03-27T12:12:00Z",
+      "senderId": "AGT-011",
+      "senderName": "Lisa Park",
+      "senderType": "agent",
+      "message": "Hi Michael, I completely understand this is worrying — you've done the right thing by contacting us straight away. Your account is locked as a security precaution, which means nobody can access it right now including the person who was attempting to log in. Let me verify your identity so I can look into this with you."
+    },
+    {
+      "timestamp": "2026-03-27T12:13:00Z",
+      "senderId": "AGT-011",
+      "senderName": "Lisa Park",
+      "senderType": "agent",
+      "message": "Can you confirm: your full name, the email address registered to the account, and the first line of your billing address?"
+    },
+    {
+      "timestamp": "2026-03-27T12:14:30Z",
+      "senderId": "CUST-00509",
+      "senderName": "Michael Thompson",
+      "senderType": "customer",
+      "message": "Michael Thompson. m.thompson@personalmail.co.uk. 14 Birchwood Avenue."
+    },
+    {
+      "timestamp": "2026-03-27T12:16:00Z",
+      "senderId": "AGT-011",
+      "senderName": "Lisa Park",
+      "senderType": "agent",
+      "message": "Thank you Michael — I've verified your identity. I can see your account. There were 7 failed login attempts between 11:43 and 11:58 from an IP address registered to a location in Eastern Europe. Your account was auto-locked at 11:58 as a security measure. This is exactly the kind of thing our systems are designed to catch."
+    },
+    {
+      "timestamp": "2026-03-27T12:17:00Z",
+      "senderId": "CUST-00509",
+      "senderName": "Michael Thompson",
+      "senderType": "customer",
+      "message": "Eastern Europe? I've never been there. Could they have accessed anything? My payment details are on the account."
+    },
+    {
+      "timestamp": "2026-03-27T12:19:00Z",
+      "senderId": "AGT-011",
+      "senderName": "Lisa Park",
+      "senderType": "agent",
+      "message": "The good news is the account was locked before any login succeeded — so no data was accessed. However, given that payment information is stored on your account, I'm transferring this to our Fraud & Security specialist Karen Fox who will do a full investigation and take any necessary protective steps. This is our standard process for this type of incident and is in your best interest. Karen will be with you in a moment."
+    },
+    {
+      "timestamp": "2026-03-27T12:21:00Z",
+      "senderId": "SPE-002",
+      "senderName": "Karen Fox",
+      "senderType": "specialist",
+      "message": "Hi Michael, I'm Karen from Lumora's Fraud & Security team. Lisa has briefed me on the situation. I've pulled the full login attempt log. The attempts were made using credential stuffing — your email address was likely part of a data breach from a third-party service. Your Lumora password was not compromised as the attempts all failed, but I'd strongly recommend changing your password on any other services where you use the same credentials."
+    },
+    {
+      "timestamp": "2026-03-27T12:23:00Z",
+      "senderId": "CUST-00509",
+      "senderName": "Michael Thompson",
+      "senderType": "customer",
+      "message": "That's a relief. What happens to my account now? And what about my payment details?"
+    },
+    {
+      "timestamp": "2026-03-27T12:25:00Z",
+      "senderId": "SPE-002",
+      "senderName": "Karen Fox",
+      "senderType": "specialist",
+      "message": "I'm running a full check on your account now. Steps I'm taking: (1) Confirming no data or payment details were accessed or modified. (2) Flagging the IP address range for enhanced monitoring. (3) Issuing you a secure password reset link to your registered email. (4) Enabling two-factor authentication on your account. You'll need to complete the reset before your account is unlocked. Is your registered email m.thompson@personalmail.co.uk still accessible to you?"
+    },
+    {
+      "timestamp": "2026-03-27T12:58:00Z",
+      "senderId": "CUST-00509",
+      "senderName": "Michael Thompson",
+      "senderType": "customer",
+      "message": "Yes that email is fine. I've received the link. Just completing the reset now."
+    }
+  ],
+  "internalNotes": [
+    {
+      "timestamp": "2026-03-27T12:18:00Z",
+      "authorId": "AGT-011",
+      "authorName": "Lisa Park",
+      "note": "7 failed login attempts 11:43-11:58 from IP range 91.108.x.x (Eastern Europe). Auto-lock triggered. No successful access confirmed. Customer verified via full name, email, billing address. Transferred to Karen Fox (SPE-002) for full fraud investigation. Customer anxious about payment data — reassured account locked before access."
+    },
+    {
+      "timestamp": "2026-03-27T12:22:00Z",
+      "authorId": "SPE-002",
+      "authorName": "Karen Fox",
+      "note": "Credential stuffing attack confirmed. Email appears in HaveIBeenPwned dataset from 2025 LinkedIn breach. No Lumora data compromised. Actions: IP block logged, secure reset issued, 2FA enabled. Payment data confirmed unaccessed. Monitoring flagged for 72hrs. Will update case on completion of customer password reset."
+    }
+  ],
+  "currentState": "Escalated — Specialist Owns",
+  "pendingAction": "Karen Fox to confirm password reset completed by customer and verify account is fully secured before closing.",
+  "nextBestAction": "Await customer password reset confirmation. Once complete, unlock account, send security summary email, and close with RES-001."
+}

@@ -1,0 +1,104 @@
+LUMORA CUSTOMER SERVICES
+ESCALATION AND SWARM COLLABORATION PROTOCOL
+Version 2.1 | Effective: January 2026 | Owner: Customer Operations
+
+────────────────────────────────────────────────────────────────
+1. PURPOSE
+────────────────────────────────────────────────────────────────
+This protocol defines when and how agents escalate conversations, request specialist input, or transfer ownership. It ensures accountability is always clear, SLAs are protected, and the customer experiences a seamless resolution regardless of how many internal parties are involved.
+
+────────────────────────────────────────────────────────────────
+2. ESCALATION TRIGGERS — WHEN TO ESCALATE
+────────────────────────────────────────────────────────────────
+
+Escalate to SUPERVISOR when:
+- Customer requests to speak to a manager or supervisor.
+- Compensation or credit required exceeds agent authority (see Refund and Compensation Policy).
+- Formal complaint is being made (or implied strongly).
+- SLA is breached or at risk of breach on a high-priority case.
+- Customer has expressed intent to leave (churn risk) and standard retention tools are exhausted.
+- The case involves a vulnerable customer, safeguarding concern, or distressing situation.
+- Media or social media threat made by customer.
+- The agent is uncertain about the appropriate policy outcome.
+
+Escalate to BILLING SPECIALIST when:
+- Duplicate or incorrect charges that cannot be confirmed without billing system access.
+- Payment failure or direct debit investigation required.
+- Invoice dispute that requires line-by-line review.
+- Refund requires system-level processing beyond agent tools.
+
+Escalate to FRAUD & SECURITY SPECIALIST when:
+- Suspicious account activity or login attempts from unrecognised location/device.
+- Customer reports they did not authorise a transaction or account change.
+- Account lockout due to security trigger.
+- Identity verification concerns.
+- Data breach or phishing reported by customer.
+
+────────────────────────────────────────────────────────────────
+3. HOW TO ESCALATE — INTERNAL COLLABORATION THREAD
+────────────────────────────────────────────────────────────────
+
+3.1 What to include when requesting specialist or supervisor input:
+- Case ID and customer name
+- Clear summary of the issue (2–3 sentences)
+- What you have already done / confirmed
+- The specific question or action you need from them
+- Any time constraint or SLA risk
+- Proposed resolution (if applicable) for approval
+
+3.2 Ownership during escalation:
+- The original agent retains ownership until a formal handoff is accepted.
+- Specialists contribute internally — they do not send external replies unless they are formally assigned as conversation owner.
+- Supervisors may take ownership or may approve an action and return ownership to the agent — both must be recorded.
+
+3.3 Response expectations:
+- Supervisor to respond to escalation requests within 15 minutes during operating hours.
+- Billing Specialist to respond within 30 minutes.
+- Fraud & Security Specialist to respond within 10 minutes (critical priority cases).
+
+────────────────────────────────────────────────────────────────
+4. HANDOFF PROTOCOL
+────────────────────────────────────────────────────────────────
+
+4.1 When a formal handoff is required:
+- Agent cannot resolve and specialist/supervisor must take full ownership.
+- Agent is going off-shift and case is unresolved.
+- Customer has explicitly requested a different handler.
+
+4.2 Handoff package must include:
+- Current conversation state
+- Issue summary (AI-generated or manually written)
+- What has been tried / offered / promised
+- Open questions or pending items
+- SLA status
+- Customer sentiment and any retention flags
+- Proposed next action
+
+4.3 Acceptance rules:
+- Receiving party must explicitly accept the handoff before the original agent is released from accountability.
+- System must update ownership, queue assignment, and audit trail on acceptance.
+
+────────────────────────────────────────────────────────────────
+5. SLA RULES
+────────────────────────────────────────────────────────────────
+
+Channel          | Standard SLA | Social/Chat SLA | Critical (Security/Fraud)
+----------------|--------------|-----------------|---------------------------
+Email           | 8 hours      | —               | 2 hours
+Web Chat        | 4 hours      | —               | 1 hour
+Twitter/Social  | 2 hours      | —               | 1 hour
+WhatsApp        | 4 hours      | —               | 1 hour
+Security cases  | —            | —               | 1 hour
+
+SLA clock starts from conversation creation time.
+SLA clock pauses when waiting for customer response (agent must mark status accordingly).
+SLA breach does NOT pause the clock — supervisor is auto-notified on breach.
+
+────────────────────────────────────────────────────────────────
+6. COMPLAINT HANDLING
+────────────────────────────────────────────────────────────────
+- Formal complaint must be logged using complaint code COMP-[year]-[sequence].
+- Customer must be informed the complaint has been logged and given the reference.
+- Complaints are reviewed by Team Leader within 2 working days.
+- Ofcom guidelines apply: written response within 8 weeks.
+- Repeat complaints from same customer within 90 days: auto-flag to Head of Customer Operations.

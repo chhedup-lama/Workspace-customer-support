@@ -1,0 +1,92 @@
+LUMORA CUSTOMER SERVICES
+RETURNS AND EQUIPMENT POLICY
+Version 1.5 | Effective: January 2026 | Owner: Logistics & Customer Operations
+
+────────────────────────────────────────────────────────────────
+1. PURPOSE
+────────────────────────────────────────────────────────────────
+This policy covers the return, replacement, and exchange of Lumora equipment including routers, hubs, extenders, and accessories. It defines agent authority, customer entitlements, and the operational process for managing equipment issues.
+
+────────────────────────────────────────────────────────────────
+2. WRONG ITEM DELIVERED
+────────────────────────────────────────────────────────────────
+If a customer receives an item different from what they ordered:
+
+Customer entitlement:
+- Free return of incorrect item via prepaid courier label.
+- Replacement of correct item dispatched same day as return receipt (subject to stock).
+- Goodwill credit of £5 applied to account as standard.
+- If customer has been without their correct equipment for more than 5 days due to our error: supervisor may approve additional credit up to £20.
+
+Agent actions:
+Step 1: Confirm the order reference and what was ordered vs. received.
+Step 2: Generate a prepaid returns label via the courier portal (Lumora Logistics System).
+Step 3: Email the label to the customer's registered email address. Label also downloadable from the returns portal.
+Step 4: Reserve the correct replacement item in the warehouse system against the order reference.
+Step 5: Apply £5 goodwill credit to the account.
+Step 6: Log return tracking reference in internal notes.
+Step 7: Confirm all steps to the customer in writing.
+Step 8: Mark case as "Pending Customer Response" — awaiting return receipt confirmation.
+
+Returns label delivery:
+- Email delivery is typically within 10 minutes of generation.
+- If customer reports non-receipt after 30 minutes: check email address, regenerate and resend.
+- Alternative: provide the returns tracking reference so customer can access label via Lumora Returns Portal directly.
+
+────────────────────────────────────────────────────────────────
+3. DAMAGED ITEM DELIVERED
+────────────────────────────────────────────────────────────────
+- Customer must report damage within 7 days of delivery.
+- Free return and replacement applies — same process as wrong item.
+- If damage appears to be caused by carrier: log a courier damage claim (internal process via Logistics team).
+- Agent should ask customer to retain packaging if carrier claim is likely.
+
+────────────────────────────────────────────────────────────────
+4. ITEM NOT RECEIVED (NOT DELIVERED)
+────────────────────────────────────────────────────────────────
+- Customer must report non-delivery within 14 days of dispatch.
+- Agent checks tracking status via Lumora Logistics System.
+- If tracking shows delivered but customer disputes: raise a courier investigation (5–7 working days).
+- If tracking shows undelivered or lost: replacement dispatched immediately, no investigation required first.
+- If item marked delivered to a safe place or neighbour: agent advises customer to check with neighbours and safe place locations listed in delivery notification.
+
+────────────────────────────────────────────────────────────────
+5. CUSTOMER-INITIATED RETURNS (CHANGE OF MIND)
+────────────────────────────────────────────────────────────────
+- 14-day cooling off period from delivery date (statutory right).
+- Within 14 days: full refund on return of item in original condition. Customer pays return postage unless item is faulty.
+- Outside 14 days: returns not accepted for change of mind unless item is faulty.
+- Equipment provided as part of a service contract: return terms governed by the service agreement, not standalone returns policy.
+
+────────────────────────────────────────────────────────────────
+6. FAULTY EQUIPMENT
+────────────────────────────────────────────────────────────────
+- Under 30 days: replacement or full refund — customer's choice.
+- 30 days to 6 months: Lumora must repair or replace. If neither possible, refund.
+- 6 months to 2 years: customer must demonstrate fault was present at time of purchase (Lumora will assist with diagnostic).
+- Over 2 years: no statutory obligation, but goodwill assessment may be offered for loyal customers.
+
+────────────────────────────────────────────────────────────────
+7. EQUIPMENT RETURN LOGISTICS
+────────────────────────────────────────────────────────────────
+Returns courier: DPD (primary), Evri (secondary).
+Return window once label issued: 14 days.
+Return receipt to replacement dispatch: same working day if received before 14:00; next working day if after 14:00.
+Replacement dispatch confirmation: customer emailed automatically from logistics system.
+Return label re-issue: agent can regenerate up to 3 times on same case. Fourth time: refer to logistics team.
+
+────────────────────────────────────────────────────────────────
+8. AGENT AUTHORITY — EQUIPMENT CASES
+────────────────────────────────────────────────────────────────
+Agents can independently:
+- Issue prepaid return labels.
+- Reserve replacement items.
+- Apply goodwill credit up to £25.
+- Resend return labels up to 3 times.
+- Initiate courier damage claims.
+
+Supervisor required for:
+- Goodwill credit above £25 on equipment cases.
+- Waiving the 14-day change-of-mind return window.
+- Approving returns for items outside warranty.
+- Authorising a refund instead of replacement on faulty items over 30 days old.

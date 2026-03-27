@@ -1,0 +1,104 @@
+LUMORA CUSTOMER SERVICES
+FRAUD AND ACCOUNT SECURITY PROTOCOL
+Version 1.8 | Effective: February 2026 | Owner: Security Operations
+
+────────────────────────────────────────────────────────────────
+1. PURPOSE
+────────────────────────────────────────────────────────────────
+This protocol defines how agents and security specialists handle suspected account compromise, fraudulent activity, and security incidents. Customer safety and data protection are the highest priorities. All actions must be recorded in the case audit trail.
+
+────────────────────────────────────────────────────────────────
+2. ACCOUNT LOCKOUT — AUTOMATED TRIGGER
+────────────────────────────────────────────────────────────────
+Lumora's systems automatically lock an account after:
+- 5 or more failed login attempts within a 30-minute window.
+- Login attempt from a flagged IP range (known threat actors, high-risk geographies).
+- Detection of credential stuffing pattern.
+- Unusual account activity (e.g., payment method changes outside normal hours).
+
+When an account is locked:
+- The customer receives an automated email notification.
+- No data is accessible while the account is locked — not by the customer or any external party.
+- The lock remains active until identity is verified and a secure password reset is completed.
+
+────────────────────────────────────────────────────────────────
+3. IDENTITY VERIFICATION (IDV) — MANDATORY BEFORE ANY ACCOUNT ACTION
+────────────────────────────────────────────────────────────────
+Before any agent or specialist can discuss account details or take any action:
+
+Required verification (any TWO of the following):
+1. Full name matching account
+2. Registered email address
+3. First line of billing address
+4. Date of birth
+5. Last 4 digits of payment card on file
+6. Account number (#ACC-XXXXX)
+
+Do NOT proceed if customer cannot provide two matching factors.
+Do NOT accept corrections to account details as verification ("no, my address is actually...").
+If verification fails: politely decline, advise customer to attend a Lumora store with photo ID.
+
+────────────────────────────────────────────────────────────────
+4. AGENT RESPONSE — ACCOUNT SECURITY INCIDENTS
+────────────────────────────────────────────────────────────────
+
+Step 1: Reassure the customer. Explain the account lock is a safety feature — no data has been compromised.
+Step 2: Verify identity (two factors — see section 3).
+Step 3: Pull login attempt log (agents can view summary; specialists can view full log).
+Step 4: If suspicious activity confirmed → immediately transfer to Fraud & Security Specialist (SPE). Do NOT attempt to resolve independently.
+Step 5: Inform customer they are being transferred to a specialist who has authority to investigate and resolve.
+Step 6: Do NOT discuss specific IP addresses, device names, or login details with the customer until specialist confirms it is safe to do so.
+
+────────────────────────────────────────────────────────────────
+5. SPECIALIST RESPONSE — FRAUD & SECURITY INVESTIGATION
+────────────────────────────────────────────────────────────────
+
+5.1 Immediate actions:
+- Review full login attempt log (timestamp, IP, device fingerprint, location).
+- Determine if breach occurred: did any attempt succeed? Was any account data viewed or modified?
+- Check if customer email appears in known breach datasets.
+- Check for unusual transactions or account changes in the last 72 hours.
+
+5.2 If NO successful breach:
+- Confirm to customer: no data accessed, account is safe.
+- Issue secure password reset link to registered email.
+- Enable two-factor authentication (mandatory for security incident cases).
+- Flag IP range for 72-hour enhanced monitoring.
+- Advise customer to update passwords on any other service where they use the same credentials.
+- Unlock account once password reset is confirmed.
+
+5.3 If SUCCESSFUL breach (data or payment accessed):
+- Do NOT unlock account until full investigation is complete.
+- Inform customer of data potentially accessed (specific — do not over-disclose).
+- Initiate Data Breach Protocol (separate document: DBP-001).
+- Notify Data Protection Officer (DPO) within 24 hours (GDPR requirement if personal data affected).
+- Issue new account credentials — full reset.
+- Freeze any payment methods if financial data was accessed.
+- Engage fraud team for transaction review.
+
+5.4 Payment card compromise:
+- Specialist must advise customer to contact their bank immediately.
+- Lumora cannot cancel the customer's bank card — this is a bank action.
+- Specialist removes compromised card from Lumora account and flags for review.
+
+────────────────────────────────────────────────────────────────
+6. COMMUNICATION STANDARDS — SECURITY INCIDENTS
+────────────────────────────────────────────────────────────────
+- Use calm, measured language — do not alarm the customer unnecessarily.
+- Be clear about what you know and what you don't know. Do not speculate.
+- Always confirm what is NOT compromised before discussing what may be affected.
+- Avoid technical jargon (IP addresses, hash values) unless the customer asks.
+- Confirm all actions taken in writing in the customer-facing thread.
+- Never tell a customer to "ignore" a security email from Lumora.
+
+────────────────────────────────────────────────────────────────
+7. MANDATORY LOGGING
+────────────────────────────────────────────────────────────────
+Every security case must record:
+- Type of incident (credential stuffing, phishing, account compromise, other)
+- IDV method used and outcome
+- Login attempt summary (number, timeframe, origin)
+- Whether breach occurred (yes/no)
+- Actions taken (reset, lock, 2FA, freeze, referral)
+- Outcome and resolution date
+- Whether DPO notification was required

@@ -1,0 +1,94 @@
+LUMORA CUSTOMER SERVICES
+SERVICE OUTAGE HANDLING PROCEDURE
+Version 2.4 | Effective: January 2026 | Owner: Customer Operations & Network Operations
+
+────────────────────────────────────────────────────────────────
+1. PURPOSE
+────────────────────────────────────────────────────────────────
+This procedure guides agents and supervisors in handling customer contacts related to broadband, landline, or TV service outages. It covers how to identify outage type, communicate with customers, apply compensation, and when to escalate.
+
+────────────────────────────────────────────────────────────────
+2. OUTAGE TYPES
+────────────────────────────────────────────────────────────────
+
+Type A — Area Outage (Network Level)
+- Multiple customers in same geographic area affected.
+- Visible on the Lumora Network Status Dashboard (internal tool).
+- Customer's individual line/equipment is not at fault.
+- Resolution driven by Network Operations Engineering team.
+- ETA provided by Network Operations — communicate to customer, caveat as estimate.
+
+Type B — Line Fault (Individual)
+- Only this customer's service is affected.
+- May require remote diagnostic or engineer visit.
+- Handled by Technical Support or Field Operations.
+
+Type C — Equipment Fault
+- Customer router, hub, or device has failed.
+- Troubleshooting steps first; if unresolved, replacement or engineer visit required.
+
+Type D — Scheduled Maintenance
+- Planned outage pre-communicated to customers (7 days notice for >4 hours, 24 hours for <4 hours).
+- No compensation applicable for planned maintenance communicated in advance.
+- If customer was not notified correctly: treat as Type A for compensation purposes.
+
+────────────────────────────────────────────────────────────────
+3. AGENT RESPONSE STEPS
+────────────────────────────────────────────────────────────────
+
+Step 1 — Empathise and acknowledge.
+Always acknowledge the impact on the customer first. Do not start with technical questions.
+
+Step 2 — Check Network Status Dashboard.
+Look up the customer's postcode. If an area outage is confirmed:
+- Confirm the outage exists to the customer.
+- Provide the current estimated resolution time (ETA) — be clear this is an estimate.
+- Do not over-promise on resolution time.
+
+Step 3 — If no area outage found:
+- Ask diagnostic questions (when did it start, any lights changed on the router, rebooted the router?).
+- If unable to resolve in chat: offer technical callback or engineer visit.
+
+Step 4 — Compensation (see Refund and Compensation Policy).
+For area outages:
+- If under 2 working days: discretionary goodwill credit available (agent authority up to £25).
+- If over 2 working days: Ofcom automatic compensation kicks in (£9.76/day after day 2).
+- For WFH customers with documented impact: consider higher discretionary credit, supervisor aware.
+
+Step 5 — Set expectations and check back.
+If the outage is ongoing and the customer has time-sensitive needs:
+- Set a proactive check-in time with the customer.
+- If ETA is revised: contact the customer immediately, don't wait for them to chase.
+- If the outage is likely to exceed 4 hours from a WFH customer's perspective: flag to supervisor.
+
+────────────────────────────────────────────────────────────────
+4. COMMUNICATION TEMPLATES
+────────────────────────────────────────────────────────────────
+
+Template A — Area Outage Confirmed:
+"I can confirm there is a known outage affecting your area [POSTCODE] which began at approximately [TIME]. Our engineering team is working on it and the current estimated resolution is [TIME/DATE]. I sincerely apologise for the disruption. I've applied a [£AMOUNT] credit to your account as a gesture of goodwill."
+
+Template B — No Outage Found (Starting Diagnostics):
+"I can't see a network-level outage in your area, so let's investigate your individual connection. Could you check the lights on your Lumora Hub for me? If the [COLOUR] light is showing, that would indicate..."
+
+Template C — Proactive Update (Outage Running Long):
+"Hi [NAME] — I wanted to reach out proactively as promised. Unfortunately the outage in your area is taking longer than initially estimated. The revised ETA from our engineering team is now [NEW TIME]. I'm sorry for the continued disruption and for any impact this is having. [ADDITIONAL ACTION IF APPLICABLE]."
+
+────────────────────────────────────────────────────────────────
+5. WORKING FROM HOME (WFH) CUSTOMERS
+────────────────────────────────────────────────────────────────
+- WFH customers have a higher business impact from outages.
+- When a WFH customer is identified: record it in internal notes and consider elevated credit.
+- If a WFH customer has back-to-back professional commitments: flag to supervisor for priority monitoring.
+- Offer the customer a mobile data pack if available on their account type (Lumora Plus/Premium tiers).
+- Do not make promises about resolution times you cannot guarantee.
+
+────────────────────────────────────────────────────────────────
+6. ESCALATION TRIGGERS
+────────────────────────────────────────────────────────────────
+Escalate to supervisor when:
+- Outage has exceeded 4 hours and customer is a WFH or business account.
+- Customer threatens to leave or requests a MAC code / switching process.
+- Compensation required above agent authority (>£25).
+- Outage ETA has changed more than twice.
+- Customer is distressed or vulnerable.

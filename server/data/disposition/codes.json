@@ -1,0 +1,24 @@
+{
+  "outcomeCodes": [
+    { "code": "RES-001", "label": "Fully Resolved", "description": "Issue resolved to customer satisfaction, no further action required." },
+    { "code": "RES-002", "label": "Resolved — Credit Applied", "description": "Issue resolved with a service credit or goodwill gesture applied to account." },
+    { "code": "RES-003", "label": "Resolved — Refund Processed", "description": "Issue resolved with a monetary refund processed to original payment method." },
+    { "code": "RES-004", "label": "Escalated — Pending", "description": "Case escalated internally, resolution pending specialist or supervisor action." },
+    { "code": "RES-005", "label": "Awaiting Customer", "description": "Agent action complete, waiting for customer to confirm or respond." },
+    { "code": "RES-006", "label": "Closed — No Action Required", "description": "Issue reviewed, no action necessary or customer withdrew request." },
+    { "code": "RES-007", "label": "Complaint Logged", "description": "Formal complaint registered. Separate complaint handling process initiated." },
+    { "code": "RES-008", "label": "Referred to Third Party", "description": "Issue referred to external provider, regulator, or partner." }
+  ],
+  "reasonCodes": [
+    { "code": "RSN-101", "label": "Billing Dispute", "description": "Customer disputes a charge, invoice amount, or payment taken." },
+    { "code": "RSN-102", "label": "Service Outage", "description": "Customer reporting loss of service due to network or system outage." },
+    { "code": "RSN-103", "label": "Engineer No-Show", "description": "Scheduled engineer visit did not take place without adequate notice." },
+    { "code": "RSN-104", "label": "Account Security", "description": "Suspicious activity, account lockout, or potential unauthorised access." },
+    { "code": "RSN-105", "label": "Equipment / Delivery Issue", "description": "Wrong item delivered, item damaged, or item not received." },
+    { "code": "RSN-106", "label": "Policy Exception Requested", "description": "Customer requesting an outcome outside of standard policy parameters." },
+    { "code": "RSN-107", "label": "Cancellation / Churn Risk", "description": "Customer requesting cancellation or expressing intent to leave." },
+    { "code": "RSN-108", "label": "Technical Fault", "description": "Device, router, or service configuration issue reported by customer." },
+    { "code": "RSN-109", "label": "Complaint — Service Quality", "description": "Customer formally complaining about the quality of service received." },
+    { "code": "RSN-110", "label": "General Enquiry", "description": "Customer enquiry not related to a fault or complaint." }
+  ]
+}

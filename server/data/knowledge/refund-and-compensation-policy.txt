@@ -1,0 +1,116 @@
+LUMORA CUSTOMER SERVICES
+REFUND AND COMPENSATION POLICY
+Version 3.2 | Effective: January 2026 | Owner: Customer Operations
+
+────────────────────────────────────────────────────────────────
+1. PURPOSE
+────────────────────────────────────────────────────────────────
+This policy sets out the rules governing refunds and compensation for Lumora customers across all channels and service types. It exists to ensure fair, consistent outcomes and to empower agents and supervisors to resolve issues within defined authority limits.
+
+────────────────────────────────────────────────────────────────
+2. REFUND POLICY — BILLING ERRORS
+────────────────────────────────────────────────────────────────
+
+2.1 Duplicate Charges
+If a customer has been charged twice for the same service period:
+- The duplicate amount must be refunded in full with no deduction.
+- Refund is processed to the original payment method.
+- Standard processing time: 3–5 working days.
+- Agent authority: Agents may initiate a refund up to £150 without supervisor approval.
+- Supervisor approval required: Refunds above £150.
+- A goodwill credit of £10 should be applied to the account as standard for duplicate charge incidents to acknowledge the inconvenience.
+- Agent must log the root cause in internal notes and flag to billing team for system investigation.
+
+2.2 Incorrect Charges
+If a customer has been charged an incorrect amount (not a duplicate):
+- Difference between amount charged and correct amount must be refunded.
+- Agent investigates with billing specialist if root cause is unclear.
+- Agent authority: Up to £75 without approval.
+- Supervisor approval: £75–£500.
+
+2.3 Refunds for Cancelled Services
+- Pro-rata refund applies from date of cancellation request.
+- 14-day cooling off period from contract start: full refund, no questions asked.
+- Outside cooling off period: refer to cancellation policy.
+
+────────────────────────────────────────────────────────────────
+3. COMPENSATION — SERVICE DISRUPTION
+────────────────────────────────────────────────────────────────
+
+3.1 Outage Compensation
+Lumora follows Ofcom's Automatic Compensation Scheme:
+- Broadband or landline goes down and is not fixed after 2 working days: £9.76 per day after the initial 2 days.
+- Engineers miss an appointment or cancel with less than 24 hours notice: £30 automatic credit.
+- New service delayed beyond agreed start date: £6.10 per day of delay.
+
+3.2 Discretionary Goodwill Credit (Outages)
+Agents may apply discretionary goodwill credits in addition to automatic compensation:
+- Agent authority: up to £25 per incident without approval.
+- Supervisor authority: £25–£100 per incident.
+- Credits above £100 require Head of Customer Operations approval.
+- Credits should be proportionate to impact, customer tenure, and account value.
+- WFH customers with documented productivity impact may qualify for higher discretionary credits.
+
+3.3 Credit Application
+- Credits are applied to the customer's next invoice.
+- Credit must be confirmed to the customer in writing (via the conversation thread).
+- Agent must record the credit amount and reason in internal notes.
+
+────────────────────────────────────────────────────────────────
+4. COMPENSATION — MISSED ENGINEER APPOINTMENTS
+────────────────────────────────────────────────────────────────
+
+4.1 Standard Missed Appointment
+- Automatic credit: £30 applied to account within 5 working days.
+- Agent must log: appointment reference, engineer name/ID if known, reason for no-show.
+
+4.2 No-Show with Aggravating Circumstances
+Aggravating circumstances include: no notification given to customer, customer took annual leave or arranged childcare, repeat no-show for same appointment type, vulnerable customer.
+- Standard credit: £50.
+- Enhanced credit (supervisor approval required): up to £100.
+- Enhanced credit criteria: customer can demonstrate financial or significant personal impact. Proof not required but should be noted in case record.
+
+4.3 Repeat No-Show
+If this is the second or subsequent missed appointment within 12 months:
+- Minimum credit: £75.
+- Supervisor automatically notified.
+- Formal complaint logged on customer record.
+- Priority rebook to earliest available slot — field operations to confirm within 4 working hours.
+
+────────────────────────────────────────────────────────────────
+5. AUTHORITY MATRIX
+────────────────────────────────────────────────────────────────
+
+Action                          | Agent    | Supervisor | Head of Ops
+-------------------------------|----------|------------|------------
+Goodwill credit                | Up to £25| Up to £100 | Unlimited
+Refund (billing error)         | Up to £150| Up to £500| Unlimited
+Missed appt standard credit    | Yes (£30)| Yes        | Yes
+Missed appt enhanced credit    | No       | Up to £100 | Unlimited
+Service credit (outage)        | Up to £25| Up to £100 | Unlimited
+Waive early termination fee    | No       | Yes        | Yes
+Offer free upgrade             | No       | Yes        | Yes
+
+────────────────────────────────────────────────────────────────
+6. PROCESS FOR AGENT
+────────────────────────────────────────────────────────────────
+
+Step 1: Identify the type of issue (outage, billing error, missed appointment, other).
+Step 2: Check customer account for prior credits in the last 90 days — multiple credits may require supervisor awareness.
+Step 3: Determine appropriate credit/refund amount within your authority.
+Step 4: If above your authority, request supervisor via internal collaboration thread with:
+  - Issue summary
+  - Proposed amount
+  - Justification
+  - Customer account details
+Step 5: Confirm outcome to customer in writing.
+Step 6: Record all credits, refunds, and approvals in internal notes with amounts and reasons.
+Step 7: Select correct disposition and reason codes at case close.
+
+────────────────────────────────────────────────────────────────
+7. WHAT NOT TO DO
+────────────────────────────────────────────────────────────────
+- Do not promise compensation amounts to customers before you have confirmed your authority or received approval.
+- Do not apply multiple credits to the same incident without supervisor awareness.
+- Do not offer refunds for issues outside Lumora's responsibility without supervisor approval.
+- Do not make verbal commitments that are not recorded in the conversation thread.
